@@ -1,0 +1,83 @@
+# Toolshop – Cypress Test Automation
+
+## Overview
+
+An end-to-end test automation project for the Toolshop web application, developed using Cypress and JavaScript.
+
+The project focuses on functional UI testing, positive and negative scenarios, stable selectors, and reusable test setup.
+
+## Technology Stack
+
+- JavaScript
+- Cypress
+- Node.js
+- npm
+- Git & GitHub
+
+## Application Under Test
+
+https://practicesoftwaretesting.com/
+
+## Test Coverage
+
+### Product Search
+
+- Search form visibility
+- Search for Hammer
+- Search for Pliers
+- Search for a non-existing product
+- Reset product search
+
+### Login
+
+- Login form visibility
+
+**Total: 6 automated test cases**
+
+## Testing Approach
+
+- Positive and negative test scenarios
+- Independent test cases
+- Stable selectors using `data-test` attributes
+- Reusable test setup using `beforeEach()`
+- UI interactions and assertions
+
+## Installation
+
+```bash
+git clone https://github.com/MaciejMatch/cypress-toolshop-automation.git
+cd cypress-toolshop-automation
+npm ci
+```
+
+## Running Tests
+
+Interactive mode:
+
+```bash
+npx cypress open
+```
+
+Headless mode:
+
+```bash
+npx cypress run
+```
+
+## Planned Improvements
+
+- Login functionality testing
+- Product filtering and sorting
+- Shopping cart scenarios
+- Data-driven testing
+- API testing
+- Network interception
+- CI/CD integration
+
+## Project Status
+
+In active development.
+
+## Author
+
+Maciej Miszewski

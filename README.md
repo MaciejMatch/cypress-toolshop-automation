@@ -27,12 +27,16 @@ https://practicesoftwaretesting.com/
 - Search for Pliers
 - Search for a non-existing product
 - Reset product search
+- Search for Screwdriver
 
 ### Login
 
 - Login form visibility
+- Login with invalid credentials
+- Login with empty credentials
+- Login with invalid email format
 
-**Total: 6 automated test cases**
+**Total: 11 automated test cases**
 
 ## Testing Approach
 
@@ -41,6 +45,7 @@ https://practicesoftwaretesting.com/
 - Stable selectors using `data-test` attributes
 - Reusable test setup using `beforeEach()`
 - UI interactions and assertions
+- Loop-based assertions using JavaScript arrays and for...of
 
 ## Installation
 

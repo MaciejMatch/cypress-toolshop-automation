@@ -33,6 +33,12 @@ describe('Product search', () => {
         cy.get('[data-test="search-term"]').should('not.exist');
         cy.get('[data-test="product-name"]').first().should('be.visible')
 
+    });
+    it('Search for Screwdriver',() => {
+        cy.get('[data-test="search-query"]').type('Screwdriver');
+        cy.get('[data-test="search-submit"]').click();
+        cy.get('[data-test="search-term"]').should('contain.text','Screwdriver');
+        cy.get('[data-test="product-name"]').first().should('contain.text','Screwdriver');
     })
 });
 

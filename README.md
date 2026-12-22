@@ -36,6 +36,11 @@ https://practicesoftwaretesting.com/
 - Login with empty credentials
 - Login with invalid email format
 
+### Registration
+
+- Verify registration form visibility
+- Verify visibility of all 13 registration form elements using JavaScript arrays and for...of loops
+
 **Total: 11 automated test cases**
 
 ## Testing Approach

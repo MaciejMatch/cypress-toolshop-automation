@@ -24,6 +24,5 @@ describe('Login', () => {
         cy.get('[data-test="login-submit"]').click();
         cy.get('[data-test="email-error"]').should('contain.text',"Email format is invalid");
         cy.get('[data-test="login-error"]').should('not.exist');
-
     });
 })

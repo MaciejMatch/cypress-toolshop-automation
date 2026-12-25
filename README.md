@@ -40,8 +40,10 @@ https://practicesoftwaretesting.com/
 
 - Verify registration form visibility
 - Verify visibility of all 13 registration form elements using JavaScript arrays and for...of loops
-
-**Total: 11 automated test cases**
+- Register a new user with valid data
+- Generate dynamic email and password using JavaScript
+- Verify redirection to the login page after registration
+**Total: 12 automated test cases**
 
 ## Testing Approach
 
@@ -51,6 +53,9 @@ https://practicesoftwaretesting.com/
 - Reusable test setup using `beforeEach()`
 - UI interactions and assertions
 - Loop-based assertions using JavaScript arrays and for...of
+- Dynamic test data generation using template literals and Date.now()
+- Date input and dropdown handling
+- URL and form value assertions
 
 ## Installation
 
